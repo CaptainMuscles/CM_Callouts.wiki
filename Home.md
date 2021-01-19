@@ -1,8 +1,8 @@
-Adding custom callouts for personal use or to existing mods:
+# Adding custom callouts for personal use or to existing mods:
 
 (Skip to step 2 or 3 if you are adding to an existing mod)
-[h2]1. Create a folder for your mod[/h2]
-    [u]Locate your Rimworld installation folder[/u]
+## 1. Create a folder for your mod
+    _Locate your Rimworld installation folder_
         C:\Program Files (x86)\Steam\steamapps\common\RimWorld    - for many/most of you on windows
     
 [u]In Rimworld\Mods add a folder for your mod.[/u]
