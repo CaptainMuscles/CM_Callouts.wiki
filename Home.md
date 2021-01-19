@@ -6,7 +6,7 @@ Locate your Rimworld installation folder
  - C:\Program Files (x86)\Steam\steamapps\common\RimWorld    -    for many/most of you on windows
     
 In Rimworld\Mods add a folder for your mod.
-        C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\YourModFolder
+ - C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\YourModFolder
     
 ## 2. Create folder structure inside your mod folder
 Inside your mod folder add the following folder
@@ -49,10 +49,10 @@ Put the following inside it and replace the added lines with your own. These mus
 The above example adds entries for ranged and melee attack callouts. You can add or remove more "PatchOperationAdd" entries for each callout type you want to add/remove.
 
 Replace "CM_Callouts_RulePack_Melee_Attack" or "CM_Callouts_RulePack_Ranged_Attack " with the defName of the callout you want to replace. Here is a list of callout defNames currently supported:
-[code]CM_Callouts_RulePack_Melee_Attack - melee attack attempt
+`CM_Callouts_RulePack_Melee_Attack - melee attack attempt
 CM_Callouts_RulePack_Ranged_Attack - ranged attack attempt
-CM_Callouts_RulePack_Drafted - being drafted[/code]
+CM_Callouts_RulePack_Drafted - being drafted`
 
 The new callout entries can contain keywords that will be replaced by either a random entry from a text file or specific data from the current in-game situation.
 
-For random entries, you can use any keyword defined in GlobalUtility->rulesFiles in the following base game file: [code]...\RimWorld\Data\Core\Defs\RulePackDefs\RulePacks_Global.xml[/code]
+For random entries, you can use any keyword defined in GlobalUtility->rulesFiles in the following base game file: `...\RimWorld\Data\Core\Defs\RulePackDefs\RulePacks_Global.xml`
