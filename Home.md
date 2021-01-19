@@ -2,19 +2,19 @@
 
 (Skip to step 2 or 3 if you are adding to an existing mod)
 ## 1. Create a folder for your mod
-    _Locate your Rimworld installation folder_
-        C:\Program Files (x86)\Steam\steamapps\common\RimWorld    - for many/most of you on windows
+Locate your Rimworld installation folder
+ - C:\Program Files (x86)\Steam\steamapps\common\RimWorld    -    for many/most of you on windows
     
-[u]In Rimworld\Mods add a folder for your mod.[/u]
+In Rimworld\Mods add a folder for your mod.
         C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\YourModFolder
     
-[h2]2. Create folder structure inside your mod folder[/h2]
-[u]Inside your mod folder add the following folder[/u]
-        YourModFolder\Patches
+## 2. Create folder structure inside your mod folder
+Inside your mod folder add the following folder
+ - YourModFolder\Patches
 
-[h2]4. Add a patch xml file in YourModFolder\Patches with a unique name ex: YourModCallouts.xml[/h2]
+## 3. Add a patch xml file in YourModFolder\Patches with a unique name ex: YourModCallouts.xml
 Put the following inside it and replace the added lines with your own. These must start with "<li>rule->" and end with "</li>"
-    [code]<?xml version="1.0" encoding="utf-8" ?>
+`<?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
   <Operation Class="PatchOperationFindMod">
@@ -44,7 +44,7 @@ Put the following inside it and replace the added lines with your own. These mus
       </match>
     </Operation>
 	
-</Patch>[/code]
+</Patch>`
 
 The above example adds entries for ranged and melee attack callouts. You can add or remove more "PatchOperationAdd" entries for each callout type you want to add/remove.
 
