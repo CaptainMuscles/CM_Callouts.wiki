@@ -63,3 +63,23 @@ The new callout entries can contain keywords that will be replaced by either a r
 
 For random entries, you can use any keyword defined in GlobalUtility->rulesFiles in the following base game file:
 `...\RimWorld\Data\Core\Defs\RulePackDefs\RulePacks_Global.xml`
+
+the example xml code above uses the
+```
+[AdjectiveBadass]
+[BodyPart]
+[ConceptBadass]
+[PersonalCharacteristic]
+```
+entries from that file.
+
+## Special Keywords provided by the Callouts mod:
+```
+[WEAPON_label]       - the label of the weapon, ex: 'knife'
+[WEAPON_definite]    - the label of the weapon with definite article, ex: 'the knife'
+[WEAPON_indefinite]  - the label of the weapon with indefinite article, ex: 'a knife'
+[WEAPON_stuffLabel]  - the label of the stuff the weapon is made of, ex: 'plasteel'
+[WEAPON_title]       - the title of the weapon, if it is considered a work of art (masterwork or legendary)
+[WEAPON_quality]     - the quality of the weapon, ex: 'awful'
+```
+If the requested keyword doesn't make sense for a situation, such as [WEAPON_stuffLabel] for an unstuffed weapon, or [WEAPON_title] for a low-quality item, then that callout entry will simply be ignored during callout creation.
