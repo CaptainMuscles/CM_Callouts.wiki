@@ -15,7 +15,8 @@ Inside your mod folder add the following folder
 ## 3. Add a patch xml file in YourModFolder\Patches with a unique name ex: YourModCallouts.xml
 Put the following inside it and replace the added lines with your own. These must start with `<li>rule->` and end with `</li>`
 
-`<?xml version="1.0" encoding="utf-8" ?>
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
   <Operation Class="PatchOperationFindMod">
@@ -45,7 +46,7 @@ Put the following inside it and replace the added lines with your own. These mus
       </match>
     </Operation>
 	
-</Patch>`
+</Patch>```
 
 The above example adds entries for ranged and melee attack callouts. You can add or remove more "PatchOperationAdd" entries for each callout type you want to add/remove.
 
