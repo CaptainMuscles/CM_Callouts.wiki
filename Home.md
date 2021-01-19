@@ -73,7 +73,8 @@ the example xml code above uses the
 ```
 entries from that file.
 
-## Special Keywords provided by the Callouts mod:
+## Special Keywords provided by the Callouts mod
+For the currently equipped weapon of the pawn calling out:
 ```
 [WEAPON_label]       - the label of the weapon, ex: 'knife'
 [WEAPON_definite]    - the label of the weapon with definite article, ex: 'the knife'
