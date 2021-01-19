@@ -53,9 +53,11 @@ The above example adds entries for ranged and melee attack callouts. You can add
 
 Replace "CM_Callouts_RulePack_Melee_Attack" or "CM_Callouts_RulePack_Ranged_Attack " with the defName of the callout you want to replace. Here is a list of callout defNames currently supported:
 
-`CM_Callouts_RulePack_Melee_Attack - melee attack attempt
+```
+CM_Callouts_RulePack_Melee_Attack - melee attack attempt
 CM_Callouts_RulePack_Ranged_Attack - ranged attack attempt
-CM_Callouts_RulePack_Drafted - being drafted`
+CM_Callouts_RulePack_Drafted - being drafted
+```
 
 The new callout entries can contain keywords that will be replaced by either a random entry from a text file or specific data from the current in-game situation.
 
