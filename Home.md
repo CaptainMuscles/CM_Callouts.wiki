@@ -13,7 +13,7 @@ Inside your mod folder add the following folder
  - YourModFolder\Patches
 
 ## 3. Add a patch xml file in YourModFolder\Patches with a unique name ex: YourModCallouts.xml
-Put the following inside it and replace the added lines with your own. These must start with "<li>rule->" and end with "</li>"
+Put the following inside it and replace the added lines with your own. These must start with `<li>rule->` and end with `</li>`
 `<?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
@@ -49,10 +49,12 @@ Put the following inside it and replace the added lines with your own. These mus
 The above example adds entries for ranged and melee attack callouts. You can add or remove more "PatchOperationAdd" entries for each callout type you want to add/remove.
 
 Replace "CM_Callouts_RulePack_Melee_Attack" or "CM_Callouts_RulePack_Ranged_Attack " with the defName of the callout you want to replace. Here is a list of callout defNames currently supported:
+
 `CM_Callouts_RulePack_Melee_Attack - melee attack attempt
 CM_Callouts_RulePack_Ranged_Attack - ranged attack attempt
 CM_Callouts_RulePack_Drafted - being drafted`
 
 The new callout entries can contain keywords that will be replaced by either a random entry from a text file or specific data from the current in-game situation.
 
-For random entries, you can use any keyword defined in GlobalUtility->rulesFiles in the following base game file: `...\RimWorld\Data\Core\Defs\RulePackDefs\RulePacks_Global.xml`
+For random entries, you can use any keyword defined in GlobalUtility->rulesFiles in the following base game file:
+`...\RimWorld\Data\Core\Defs\RulePackDefs\RulePacks_Global.xml`
