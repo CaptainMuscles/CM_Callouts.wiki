@@ -91,10 +91,21 @@ For the pawn calling out:
 [INITIATOR_title]
 [INITIATOR_titleIndef]
 [INITIATOR_titleDef]
+
+[INITIATOR_royalTitleX]           - these four entries repeat for every royal title the pawn has, with X replaced by the (0-based) count
+[INITIATOR_royalTitleXIndef]
+[INITIATOR_royalTitleXDef]
+[INITIATOR_royalTitleFactionXDef]
+
+[INITIATOR_bestRoyalTitle]        - these four entries have the same info but only for the best of the royal titles found above
+[INITIATOR_bestRoyalTitleIndef]
+[INITIATOR_bestRoyalTitleDef]
+[INITIATOR_bestRoyalTitleDef]
+
 [INITIATOR_age]
 [INITIATOR_chronologicalAge]
 [INITIATOR_relationInfo]
-[INITIATOR_alienRace] <- (available if you have Humanoid Alien Races)
+[INITIATOR_alienRace]             - (available if you have Humanoid Alien Races installed)
 ```
 
 For the target/recipient of the interaction:
