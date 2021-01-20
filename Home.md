@@ -74,13 +74,35 @@ the example xml code above uses the
 entries from that file.
 
 ## Special Keywords provided by the Callouts mod
+**If an entry below is referenced by a callout, but is not available in a given situation (ex: INITIATOR_WEAPON_quality for a club) that entire callout entry will be ignored.***
+
 For the currently equipped weapon of the pawn calling out:
 ```
-[WEAPON_label]       - the label of the weapon, ex: 'knife'
-[WEAPON_definite]    - the label of the weapon with definite article, ex: 'the knife'
-[WEAPON_indefinite]  - the label of the weapon with indefinite article, ex: 'a knife'
-[WEAPON_stuffLabel]  - the label of the stuff the weapon is made of, ex: 'plasteel'
-[WEAPON_title]       - the title of the weapon, if it is considered a work of art (masterwork or legendary)
-[WEAPON_quality]     - the quality of the weapon, ex: 'awful'
+[INITIATOR_WEAPON_label]       - the label of the weapon, ex: 'knife'
+[INITIATOR_WEAPON_labelPlural] - the label of the weapon pluralized, ex: 'knives'
+[INITIATOR_WEAPON_description] - the full description of the weapon
+[INITIATOR_WEAPON_definite]    - the label of the weapon with definite article, ex: 'the knife'
+[INITIATOR_WEAPON_indefinite]  - the label of the weapon with indefinite article, ex: 'a knife'
+[INITIATOR_WEAPON_possessive]  - generally 'its'
+[INITIATOR_WEAPON_stuffLabel]  - the label of the stuff the weapon is made of, ex: 'plasteel'
+[INITIATOR_WEAPON_title]       - the title of the weapon, if it is considered a work of art (masterwork or legendary)
+[INITIATOR_WEAPON_quality]     - the quality of the weapon, ex: 'awful'
+
+[INITIATOR_WEAPON_projectile_label]       - same as above but for the attacks projectile, ex: 'rife bullet'
+[INITIATOR_WEAPON_projectile_labelPlural]
+[INITIATOR_WEAPON_projectile_description]
+[INITIATOR_WEAPON_projectile_definite]
+[INITIATOR_WEAPON_projectile_indefinite]
+[INITIATOR_WEAPON_projectile_possessive]
 ```
+
+For the currently equipped weapon of the recipient/target pawn:
+```
+[RECIPIENT_WEAPON_label]
+[RECIPIENT_WEAPON_labelPlural]
+etc.
+```
+
+(the recipient's projectile info is not currently referenced)
+
 If the requested keyword doesn't make sense for a situation, such as [WEAPON_stuffLabel] for an unstuffed weapon, or [WEAPON_title] for a low-quality item, then that callout entry will simply be ignored during callout creation.
