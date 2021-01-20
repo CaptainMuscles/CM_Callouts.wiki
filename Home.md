@@ -37,8 +37,8 @@ Put the following inside it and replace the added lines with your own. These mus
           <li Class="PatchOperationAdd">
             <xpath>/Defs/RulePackDef[defName="CM_Callouts_RulePack_Melee_Attack"]/rulePack/rulesStrings</xpath>
             <value>
-              <li>rule->look at me punch your [BodyPart]!</li>
-	      <li>rule->behold the [AdjectiveBadass] power of [ConceptBadass]!</li>
+              <li>rule->i'll destroy your [BodyPart]!</li>
+	      <li>rule->taste my [AdjectiveBadass] [INITIATOR_WEAPON_label]!</li>
             </value>
           </li>
 
@@ -68,7 +68,6 @@ the example xml code above uses the
 ```
 [AdjectiveBadass]
 [BodyPart]
-[ConceptBadass]
 [PersonalCharacteristic]
 ```
 entries from that file.
@@ -127,7 +126,6 @@ For the currently equipped weapon of the pawn calling out:
 For the currently equipped weapon of the recipient/target pawn:
 ```
 [RECIPIENT_WEAPON_label]
-[RECIPIENT_WEAPON_labelPlural]
 etc.
 ```
 
