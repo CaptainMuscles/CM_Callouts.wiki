@@ -132,3 +132,8 @@ etc.
 (the recipient's projectile info is not currently referenced)
 
 If the requested keyword doesn't make sense for a situation, such as [WEAPON_stuffLabel] for an unstuffed weapon, or [WEAPON_title] for a low-quality item, then that callout entry will simply be ignored during callout creation.
+
+## 4. More examples/info
+There is a lot more you can do than what this guide shows so far. When my hands recover from typing this, I'll add some more ;). Until you can find some more examples of what is possible in the current version of the RulePacks_Callouts.xml file in this repository:
+
+https://github.com/CaptainMuscles/CM_Callouts/blob/main/Defs/RulePackDefs/RulePacks_Callouts.xml
