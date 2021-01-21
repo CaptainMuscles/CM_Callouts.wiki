@@ -15,21 +15,21 @@ There should be an entry for every `RulePackDef` you want to translate, containi
 <LanguageData>
 
   <CM_Callouts_RulePack_Attack_Common.rulePack.rulesStrings>
-	<li>rule->Common attack callout 1</li>
-	<li>rule->Common attack callout 2</li>
-	<li>rule->Common attack callout 3 [ConceptPositive]</li>
+	<li>rule->Common attack callout 1 - [Animal]</li>
+	<li>rule->Common attack callout 2 - [ConceptBadass]</li>
+	<li>rule->Common attack callout 3 - [ConceptPositive]</li>
   </CM_Callouts_RulePack_Attack_Common.rulePack.rulesStrings>
   
   <CM_Callouts_RulePack_Ranged_Attack.rulePack.rulesStrings>
-	<li>rule->Ranged attack callout 1</li>
-	<li>rule->Ranged attack callout 2</li>
-	<li>rule->Ranged attack callout 3 [INITIATOR_WEAPON_projectile_labelPlural]</li>
+	<li>rule->Ranged attack callout 1 - [INITIATOR_WEAPON_label]</li>
+	<li>rule->Ranged attack callout 2 - [INITIATOR_WEAPON_quality]</li>
+	<li>rule->Ranged attack callout 3 - [INITIATOR_WEAPON_projectile_labelPlural]</li>
   </CM_Callouts_RulePack_Ranged_Attack.rulePack.rulesStrings>
   
   <CM_Callouts_RulePack_Melee_Attack.rulePack.rulesStrings>
-	<li>rule->Melee attack callout 1</li>
-	<li>rule->Melee attack callout 2</li>
-	<li>rule->Melee attack callout 3 [INITIATOR_WEAPON_label]</li>
+	<li>rule->Melee attack callout 1 - [INITIATOR_WEAPON_label]</li>
+	<li>rule->Melee attack callout 2 - [INITIATOR_WEAPON_quality]</li>
+	<li>rule->Melee attack callout 3 - [INITIATOR_WEAPON_labelPlural]</li>
   </CM_Callouts_RulePack_Melee_Attack.rulePack.rulesStrings>
 
 </LanguageData>
