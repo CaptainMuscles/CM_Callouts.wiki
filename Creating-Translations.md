@@ -34,3 +34,6 @@ There should be an entry for every `RulePackDef` you want to translate, containi
 
 </LanguageData>
 ```
+
+## 3. Submit a pull request to have your translation added to the main *Callouts!* repo
+https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests
